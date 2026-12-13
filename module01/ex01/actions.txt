@@ -1,0 +1,52 @@
+actions
+
+  -----------------------------------------------------------------------
+  Action                 Owner               Deadline
+  ---------------------- ------------------- ----------------------------
+  Confirm the order      You (Project        Within 4 days
+  quantity with Helena:  Manager)            
+  1,500 units for launch                     
+  plus 300 additional                        
+  units one week later.                      
+
+  Confirm the 300        You / Thomas Petit  As soon as possible
+  additional glass                           
+  globes and the                             
+  separate delivery                          
+  arrangement with                           
+  Santraginus Glass.                         
+
+  Confirm and secure     Aiko Nguyen         Within 4 days
+  transport for the                          
+  first delivery of                          
+  1,500 glass globes.                        
+
+  Receive the 1,500      Kofi Mensah /       In 3 weeks
+  glass globes from      Thomas Petit        
+  Santraginus Glass.                         
+
+  Send the matt brass 3D Sofia Reyes         Within 3 days
+  renders to Helena.                         
+
+  Produce the 3 matt     Thomas Petit        In 9 days
+  brass prototypes.                          
+
+  Update the AUBE        Sofia Reyes         Within 10 days
+  packaging with the new                     
+  logo and brand                             
+  guidelines, then send                      
+  the files to Helena                        
+  for approval before                        
+  printing.                                  
+
+  Confirm Helena’s       You / Helena Brandt Before printing; within 10
+  packaging approval                         days
+  before sending the                         
+  files to print.                            
+
+  Coordinate assembly    Thomas Petit / Aiko After globe delivery; before
+  and transport to Bazar Nguyen              launch in 45 days
+  Betelgeuse warehouses,                     
+  protecting the launch                      
+  date.                                      
+  -----------------------------------  

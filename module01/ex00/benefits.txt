@@ -1,0 +1,30 @@
+## **MISTAKE 1**
+
+- **What the AI says:** All private-sector employees under 35 can apply.
+- **What the portal says (section §2):** Applicants must be under 30 and in an apprenticeship or vocational training.
+- **How I found out:** I compared the age and eligibility conditions with section §2.
+
+## **MISTAKE 2**
+
+- **What the AI says:** Families with two dependent children qualify.
+- **What the portal says (section §3):** Families must have at least 3 dependent children, with the youngest under 2 years old or expected.
+- **How I found out:** I compared the number of children with section §3.
+
+## **MISTAKE 3**
+
+- **What the AI says:** A Family Mobility tax credit of 25%, up to €2,000, exists.
+- **What the portal says (section §5):** No such tax credit exists; the portal only mentions the moving costs deduction and states that no other moving benefit is offered.
+- **How I found out:** I checked section §5 and the portal's final statement.
+
+## **BENEFITS**
+
+| Benefit                | Organisation                | Main conditions                                                                                                  | Portal section |
+| ---------------------- | --------------------------- | ---------------------------------------------------------------------------------------------------------------- | -------------- |
+| Work Mobility Pass     | Galactic Housing Fund       | Private company with at least 10 employees, move over 70 km or to another planet, and apply before paying costs. | §1             |
+| Towel Grant            | Galactic Mobility Office    | Move to another planet, income below €60,000, and apply within 3 months.                                         | §4             |
+| Moving costs deduction | Galactic Tax Administration | Move because of work and deduct actual expenses instead of the standard 10%, keeping receipts.                   | §5             |
+| Employer contribution  | Employer                    | Depends on the company or collective agreement.                                                                  | §6             |
+
+**Bonus: Did the AI forget a benefit?**
+
+Yes, the AI forgot the Towel Grant (§4).
