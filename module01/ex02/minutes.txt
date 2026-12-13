@@ -15,14 +15,14 @@ DECISIONS
 
 ACTIONS
 
-| What | Who | By when |
-|---|---|---|
-| Produce the matt brass prototypes | Thomas Petit | In 9 days (20 December 2026) |
-| Confirm the photo shoot date with the photographer | You – Project Manager | As soon as possible; no exact deadline stated |
-| Write and send the photo shoot brief | Sofia Reyes | Within 1 week (18 December 2026) |
-| Revise the advertising budget breakdown to €12,000 and send it to Marek | Leo | In 4 days (15 December 2026) |
-| Meet Finance and seek approval for the €12,000 budget | Marek Nowak | In 8 days (19 December 2026) |
-| Send the influencer list with a cost estimate | Leo | In 8 days (19 December 2026) |
+| What                                                                    | Who                   | By when                                        |
+| ----------------------------------------------------------------------- | --------------------- | ---------------------------------------------- |
+| Produce the matt brass prototypes                                       | Thomas Petit          | In 9 days (20 December 2026)                   |
+| Confirm the photo shoot date with the photographer                      | You – Project Manager | As soon as possible (no exact deadline stated) |
+| Write and send the photo shoot brief                                    | Sofia Reyes           | Within 1 week (18 December 2026)               |
+| Revise the advertising budget breakdown to €12,000 and send it to Marek | Leo                   | In 4 days (15 December 2026)                   |
+| Meet Finance and seek approval for the €12,000 budget                   | Marek Nowak           | In 8 days (19 December 2026)                   |
+| Send the influencer list with a cost estimate                           | Leo                   | In 8 days (19 December 2026)                   |
 
 OPEN ISSUES
 - Finance has not yet approved the proposed €12,000 advertising budget.
